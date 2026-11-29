@@ -52,6 +52,7 @@ LOCAL_HEADER_LIBRARIES += libhardware_headers
 LOCAL_HEADER_LIBRARIES += libsystem_headers
 LOCAL_HEADER_LIBRARIES += libaudio_hal_headers
 LOCAL_HEADER_LIBRARIES += libarpal_headers
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
 include $(BUILD_SHARED_LIBRARY)
 
 #-------------------------------------------
@@ -93,6 +94,7 @@ LOCAL_HEADER_LIBRARIES += libhardware_headers
 LOCAL_HEADER_LIBRARIES += libsystem_headers
 LOCAL_HEADER_LIBRARIES += libaudio_hal_headers
 LOCAL_HEADER_LIBRARIES += libarpal_headers
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
 include $(BUILD_SHARED_LIBRARY)
 
 #-------------------------------------------
@@ -130,4 +132,5 @@ LOCAL_SHARED_LIBRARIES := \
 
 LOCAL_STATIC_LIBRARIES := libhealthhalutils
 
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
 include $(BUILD_SHARED_LIBRARY)

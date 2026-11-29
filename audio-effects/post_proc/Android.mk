@@ -106,6 +106,7 @@ ifeq ($(TARGET_COMPILE_WITH_MSM_KERNEL),true)
 endif
 
 LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/session/inc
 include $(BUILD_SHARED_LIBRARY)
 
 
@@ -148,6 +149,7 @@ LOCAL_MODULE:= libhwacceffectswrapper
 LOCAL_VENDOR_MODULE := true
 
 LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/session/inc
 include $(BUILD_SHARED_LIBRARY)
 endif
 
@@ -221,6 +223,7 @@ ifeq ($(TARGET_COMPILE_WITH_MSM_KERNEL),true)
 endif
 
 LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/session/inc
 include $(BUILD_SHARED_LIBRARY)
 
 
@@ -255,6 +258,7 @@ LOCAL_HEADER_LIBRARIES += libhardware_headers
 LOCAL_HEADER_LIBRARIES += libsystem_headers
 
 LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/session/inc
 include $(BUILD_SHARED_LIBRARY)
 
 endif

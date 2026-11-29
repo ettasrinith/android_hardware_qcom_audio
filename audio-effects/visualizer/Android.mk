@@ -71,5 +71,6 @@ LOCAL_CFLAGS += -Wno-tautological-compare
 LOCAL_CFLAGS += -Wno-unused-function
 LOCAL_CFLAGS += -Wno-unused-local-typedef
 
+LOCAL_C_INCLUDES += hardware/qcom-caf/sm8650/audio/primary-hal/inc
 include $(BUILD_SHARED_LIBRARY)
 endif

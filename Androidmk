@@ -6,7 +6,15 @@ MY_LOCAL_PATH := $(call my-dir)
 include $(MY_LOCAL_PATH)/hal/Android.mk
 include $(MY_LOCAL_PATH)/hal/audio_extn/Android.mk
 include $(MY_LOCAL_PATH)/audio-effects/Android.mk
-include $(MY_LOCAL_PATH)/agm/Android.mk
+# Source AGM client + parser only. Core AGM/AGMIPC remain Xiaomi prebuilts.
+include $(CLEAR_VARS)
+LOCAL_MODULE := libagm_headers
+LOCAL_VENDOR_MODULE := true
+LOCAL_EXPORT_C_INCLUDE_DIRS := $(MY_LOCAL_PATH)/agm/service/inc/public
+include $(BUILD_HEADER_LIBRARY)
+
+include $(MY_LOCAL_PATH)/agm/ipc/HwBinders/agm_ipc_client/Android.mk
+include $(MY_LOCAL_PATH)/agm/snd_parser/Android.mk
 
 endif
 endif
